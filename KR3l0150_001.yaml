@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3l0150/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 殖氏志怪記宗正卿會稽謝謨夜獨坐碗飲室中忽見人椎髮袒臂來飲傾甕不去謨以為盜援劍逐之書鈔一百四十四客星通坐書鈔二十
+  hash: sha256:14a9c1b0dd9d4000b85932bd8db0322f1e87f8d8831e5ac35e7d385fbbc0447d
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3l0150_CHANT_001-1a.1-h}
+metadata:
+  title: 殖氏志怪記
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR3l0150.xml
+hash: sha256:e4d1e7cd2899e5b855045ee3776cba922595a6fc673cb70750e57951c5941672

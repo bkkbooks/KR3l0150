@@ -1,0 +1,28 @@
+canonical_identifier: bkk:krp/KR3l0150/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR3l0150/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 殖氏志怪記
+  identifiers:
+    krp: KR3l0150
+  tags:
+    kr-categories: KR3l
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR3l0150.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR3l0150_001-CHANT.yaml, hash: 'sha256:e4d1e7cd2899e5b855045ee3776cba922595a6fc673cb70750e57951c5941672'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3l0150_001-CHANT.markers.yaml, hash: 'sha256:ee6acacad22d8184bd129626a3512554d94d28726cf1dbf174f65fbe800d4e72'}
+table_of_contents:
+- ref: {seq: 1, marker_id: KR3l0150_CHANT_001-1a.1-h, span: [body, 0, 55]}
+  label: 殖氏志怪記
+  type: section
+  level: 1
+hash: sha256:6a13a3fee2832ec211f0ff21948688a0c2c19a0991ed198046caddd63245d74d
